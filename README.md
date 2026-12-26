@@ -1,21 +1,15 @@
 <h1 align="center">👋 Hi, I'm Heritiana Rasamoelina</h1>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%F0%9F%92%BB;React+%2B+TypeScript+%2B+Node.js;Always+learning+%F0%9F%9A%80" alt="Typing SVG" />
-</p>
+<p align="center">Full-stack developer · React · TypeScript · Node.js</p>
 
 <p align="center">
   <a href="https://hrasamoe.web.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firebase&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:hrasamoevj@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://t.me/hrasamoe">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
-  <a href="https://github.com/hrasamoe">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
 </p>
 
@@ -24,43 +18,19 @@
 ### 🧠 About Me
 
 - 💼 Full-stack developer, currently employed full-time.
-- 🏫 Attended **42 Antananarivo** (C/C++ and system programming).
-- 🤖 I use AI daily to work faster and keep improving. I read, understand and own what I ship.
-- 🤝 Open to tech discussions and collaboration.
+- 🏫 Studied C/C++ and systems programming at **42 Antananarivo**.
+- 🤖 I use AI daily to work faster. I read, understand and own what I ship.
 
 ---
 
 ### 🚀 Featured Projects
 
-- 🎓 **[MyScholaria](https://github.com/hrasamoe/myscholaria)** — School management system (`TypeScript`, `React`, `MUI`, `Node` `Supabase`)
-- 🔒 **Private full-stack project** — Production architecture
+- 🎓 **[MyScholaria](https://github.com/hrasamoe/MyScholaria)**: school management SaaS (`React`, `TypeScript`, `MUI`, `Supabase`) · [Live demo](https://myscholariaa.web.app/)
+- ⚙️ **[Codexion](https://github.com/hrasamoe/PthreadEngine)**: concurrency simulation with POSIX threads and FIFO/EDF scheduling (`C`)
+- 🧩 **[A-Maze-Ing](https://github.com/hrasamoe/A-Maze-Ing)**: terminal maze generator and solver (`Python`)
 
 ---
 
 ### 🛠️ Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,materialui,vite,nodejs,express,python,c,cpp,git,postgresql,firebase,supabase&perline=8)](https://skillicons.dev)
-
----
-
-### 📊 Stats & Activity
-
-<p align="center">
-  <img height="150" src="https://github-stats-extended.vercel.app/api?username=hrasamoe&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=hrasamoe&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="./assets/streak.svg" alt="GitHub Streak" />
-</p>
-
----
-
-### 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hrasamoe/hrasamoe/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/hrasamoe/hrasamoe/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-  </picture>
-</p>
+[![My Skills](https://skillicons.dev/icons?i=ts,js,react,materialui,tailwind,nodejs,express,postgresql,supabase,firebase,python,c,cpp,git&perline=7)](https://skillicons.dev)
